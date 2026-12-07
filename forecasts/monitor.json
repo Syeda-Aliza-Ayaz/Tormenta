@@ -36,6 +36,15 @@
       "floor": -0.2577,
       "status": "insufficient_data",
       "retrain_due": false
+    },
+    {
+      "checked_on": "2026-12-07",
+      "window_end": "2026-12-06",
+      "skill": null,
+      "pairs": 75,
+      "floor": -0.2577,
+      "status": "insufficient_data",
+      "retrain_due": false
     }
   ],
   "retrains": []
